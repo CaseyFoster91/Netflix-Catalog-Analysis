@@ -16,6 +16,9 @@ The project combines SQL-based data cleaning, exploratory data analysis and vali
 - Identify data quality issues and document analytical limitations.
 
 ## 2. Dataset Overview
+**Dataset Source:** [Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows)
+**Contributor:** Shivam Bansal
+**Dataset License:** CCO: Public Domain
 
 The dataset contains historical Netflix catalog metadata, including titles, content types, release years, dates added, countries, genres, directors, cast, content ratings and durations.
 
